@@ -2,6 +2,12 @@
 
 A comprehensive jQuery plugin that supports **Gregorian**, **Persian (Jalaali)**, and **Hijri (Islamic)** calendar systems with advanced features including time picker, RTL support, and extensive customization options.
 
+## 🌐 Live Demo
+
+**Try it out:** [https://delphiassistant.github.io/MultiCalendarDatePicker/](https://delphiassistant.github.io/MultiCalendarDatePicker/)
+
+Experience all calendar systems, themes, and features in action with interactive examples.
+
 ## 🌟 Features
 
 ### 📅 Calendar Systems
